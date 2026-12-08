@@ -26,6 +26,8 @@ Tirar os metadados do arquivo **antes** de usar no projeto. A ferramenta "reemba
 
 ## Instalação
 
+### Windows
+
 1. Instale o [FFmpeg](https://ffmpeg.org) uma única vez. Abra o **Terminal** do Windows e rode:
 
    ```
@@ -36,10 +38,23 @@ Tirar os metadados do arquivo **antes** de usar no projeto. A ferramenta "reemba
 
 2. Baixe o arquivo `limpar-c2pa.bat` deste repositório e salve onde for prático (por exemplo, na Área de Trabalho).
 
+### macOS (Mac)
+
+Agora também há suporte para **Mac** na pasta [`mac/`](mac/README.md):
+
+1. Instale o [FFmpeg](https://ffmpeg.org) uma única vez pelo Terminal:
+
+   ```bash
+   brew install ffmpeg
+   ```
+
+2. Baixe a pasta [`mac/`](mac/) (ou o arquivo [`mac/instalar-limpar-c2pa.command`](mac/instalar-limpar-c2pa.command)) e dê dois cliques nele para criar automaticamente o aplicativo **`Limpar C2PA.app`** na sua **Mesa (Desktop)**.
+3. Se o macOS bloquear a abertura do `.command`, siga o passo a passo em [`mac/README.md`](mac/README.md#3-e-se-o-mac-impedir-o-command-de-iniciar).
+
 ## Como usar
 
 1. Selecione um ou mais vídeos.
-2. **Arraste em cima do `limpar-c2pa.bat`**.
+2. **Arraste em cima do `limpar-c2pa.bat`** (no Windows) ou do **`Limpar C2PA.app`** (no Mac).
 3. Para cada vídeo, aparece uma cópia com `_limpo` no nome, na mesma pasta:
 
    ```
